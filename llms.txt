@@ -4,8 +4,9 @@
 
 ## 其他文章
 
-- [念念不忘，必有回响 —— Gridea Pro，我们回来了](https://24hoursecho.github.io/post/hello-gridea-pro/): 你好，欢迎来到 Gridea Pro。 如果你正在读这篇文章，说明你已经迈出了最重要的一步——决定拥有一个属于自己的博客。
-- [Gridea Pro 完全上手指南 —— 从写作到发布，一篇搞定](https://24hoursecho.github.io/post/quick-start/): 这篇指南会带你一步一步熟悉 Gridea Pro 的界面和操作，从写第一篇文章到把博客发布到互联网上。
-- [都 2026 年了，我们为什么还要写博客](https://24hoursecho.github.io/post/why-we-write/): 你有没有过这样的时刻—— 某天深夜，突然想起一个很久没联系的人，想跟他说点什么，却发现你们之间已经隔了太多年的空白，连开口的理由都找不到了。
-- [独立博客没有死，正在死的是平庸的博客](https://24hoursecho.github.io/post/indie-blog-is-not-dead/): 你可能听过很多次这样的说法：“博客已经过时了”、“现在谁还看博客”、“有公众号和小红书就够了”。 但事实是——2026 年的今天，全球有超过 6 亿个博客，每天产生 750 万篇新文章，77% 的互联网用户仍然在定期阅读博客。 博客从未死过。真正在死的，是那些没有灵魂的博客。
-- [我为什么复活了 Gridea —— 每个想写点什么的人，都值得一个更简单的开始](https://24hoursecho.github.io/post/why-i-revived-gridea/): 2022 年 5 月 17 日，Gridea 发布了它的最后一个版本 v0.9.3。 此后，再也没有更新过。Issues 无人回复，PR 无人合并。一个曾经帮助 28,000 多位用户搭建了自己博客的工具，就这样安静地停在了那里。 我是那 28,000 人中的一个。
+- [Chapter 1: First Appearance - The Boy from Cocoyasi Village](https://24hoursecho.github.io/post/chapter-1-first-appearance-the-boy-from-cocoyasi-village/): As autumn deepened, a torrential downpour swept over Cocoyasi Village. “Whoa! Why is it suddenly raining so hard?!” “Siano, hurry!” At dusk, a black-haired boy burst out of the entrance to the oran&hellip;
+- [Chapter 1: A Different Kind of Pokémon World](https://24hoursecho.github.io/post/chapter-1-a-different-kind-of-pokemon-world/): Late autumn. Withered yellow leaves spiraled down from the sky, adding a touch of color to the harsh, rough streets. A few crows perched on a weather-beaten utility pole, their voices hoarse from ca&hellip;
+- [Chapter 1: The Sorting Ceremony](https://24hoursecho.github.io/post/chapter-1-the-sorting-ceremony/): “Susan Bones&hellip; Hufflepuff!” “Justin Finch-Fletchley&hellip; Hufflepuff!” In the magnificent Great Hall, a battered old hat sat atop a four-legged stool. Its wide, ragged mouth split open along a seam ne&hellip;
+- [Chapter 1: I've Reincarnated, and the Third Kazekage Is Gone...](https://24hoursecho.github.io/post/chapter-1-ive-reincarnated-and-the-third-kazekage-is-gone/): An endless sea of yellow sand stretched to the horizon. The air was bone-dry, and gusts of hot wind hurled grains of sand against the window, making a constant pattering sound. Rasa stared at his ref&hellip;
+- [Chapter 1: The Reincarnator, Xi Nian](https://24hoursecho.github.io/post/chapter-1-the-reincarnator-xi-nian/): A Non-Sacred Timeline Beneath the deep blue-black night sky, the neon lights of a modern metropolis glittered in dazzling splendor. The city looked even more vibrant and bustling than it did during&hellip;
+- [Chapter 1: Lost in the Rainforest](https://24hoursecho.github.io/post/chapter-1-lost-in-the-rainforest/): It took Lin Feng a full half-day to finally accept the fact that he had been transported to another world. But even as he stared at the sight before him - towering trees that seemed to scrape the sky&hellip;
